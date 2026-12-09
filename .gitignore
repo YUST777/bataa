@@ -36,3 +36,17 @@ dist-ssr
 
 # Over GitHub's 100 MB file limit; kept locally only.
 assignments/market-research/Market research startups - 6 H.pdf
+
+# Private materials (stored in YUST777/bataa_private)
+/assignments/
+/pitch/
+/brand/
+/genovate-post.md
+/mobile/design/ref/
+/web/public/ref/
+/web/public/bmc.html
+/web/public/bmc.png
+/web/public/bataa_pitch_deck_unit01.*
+/.agents/
+/.claude/
+/skills-lock.json
