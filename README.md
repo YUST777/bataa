@@ -28,6 +28,7 @@
   <img src="https://img.shields.io/badge/Supabase-23150A?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
   <img src="https://img.shields.io/badge/Three.js-23150A?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
   <img src="https://img.shields.io/badge/English_%2B_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9_RTL-FF8500?style=flat-square" alt="English and Arabic RTL" />
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-23150A?style=flat-square" alt="AGPL-3.0 License" /></a>
 </p>
 
 <p>
@@ -323,6 +324,12 @@ Built from scratch by three builders leading **ICPC HUE** at **Horus University 
 | **Abdelrahman Mohsen** | Desktop Application · Pitching · Marketing | [bataa.app](https://bataa.app) |
 | **Yousef Mohamed** | Mobile Application · Brand Identity · Landing Page | [yust.dev](https://yust.dev) · [@YUST777](https://github.com/YUST777) |
 | **Mostafa Kamal** | Mobile & Web App Assistant · UI/UX | [afosh.dev](https://afosh.dev) |
+
+---
+
+## ⚖️ License
+
+The Bataa **mobile app** (`mobile/`) and **website** (`web/`) in this repository are licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** — see the [LICENSE](./LICENSE) file for full terms.
 
 ---
 
